@@ -1,0 +1,7 @@
+interface:
+  display_name: "Website Replica"
+  short_description: "抓取并复刻网站为本地可验证镜像"
+  default_prompt: "Use $website-replica to capture a public website, localize its assets, and QA a faithful local replica."
+
+policy:
+  allow_implicit_invocation: true

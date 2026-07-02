@@ -1,0 +1,26 @@
+{
+  "name": "codex-website-replica",
+  "version": "0.1.0",
+  "description": "A Codex skill and Node toolkit for capturing and recreating public or authorized websites as local learning replicas.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "bin": {
+    "website-replica-evidence": "./scripts/collect_site_evidence.mjs",
+    "website-replica-mirror": "./scripts/build_static_mirror.mjs",
+    "website-replica-serve": "./scripts/serve_mirror.mjs"
+  },
+  "scripts": {
+    "evidence": "node scripts/collect_site_evidence.mjs",
+    "mirror": "node scripts/build_static_mirror.mjs",
+    "serve": "node scripts/serve_mirror.mjs",
+    "check": "node --check scripts/collect_site_evidence.mjs && node --check scripts/build_static_mirror.mjs && node --check scripts/serve_mirror.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.53.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
